@@ -1,0 +1,16 @@
+LXGW WenKai (霞鹜文楷) — font bundled with 逐句听写 for local use.
+
+Source file: LXGWWenKai-Light.ttf
+Family: LXGW WenKai Light
+License: SIL Open Font License 1.1
+
+Copyright 2021-2026 LXGW (https://github.com/lxgw/LxgwWenKai), with Reserved Font Name '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW'.
+Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+
+License text from the font metadata:
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org
+
+License text from the font metadata:
+
+https://openfontlicense.org

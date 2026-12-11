@@ -1,0 +1,27 @@
+
+
+# Local data and build artifacts
+.DS_Store
+.build/
+DerivedData/
+build/
+dist/
+releases/
+backups/
+xcuserdata/
+*.xcuserstate
+*.profraw
+*.log
+*.zip
+*.app
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.p12
+*.p8
+*.key
+.env
+.env.*
+__pycache__/
+build-support/screens/
